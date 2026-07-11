@@ -1,0 +1,97 @@
+{
+    "101": {
+        "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+        "details": [
+            "101",
+            "Vyshnavi",
+            "9876543210"
+        ],
+        "transaction": [
+            "2026-06-29 09:31:39.878767 , Deposited 12000",
+            "2026-06-29 09:31:43.591363 , Withdraw 2000",
+            "2026-06-29 09:31:45.561686 , Balance checked"
+        ],
+        "balance": 19600,
+        "locked": false
+    },
+    "102": {
+        "password": "fe2592b42a727e977f055947385b709cc82b16b9a87f88c6abf3900d65d0cdc3",
+        "details": [
+            "102",
+            "Tripura",
+            "9080706050"
+        ],
+        "transaction": [
+            "2026-06-29 09:34:35.202192 , Deposited 4000",
+            "2026-06-29 09:34:38.113821 , Withdraw 2000",
+            "2026-06-29 09:34:47.998090 , Balance checked"
+        ],
+        "balance": 8200,
+        "locked": false
+    },
+    "103": {
+        "password": "c4876de490dcf38b74d6c0d4f120cf01126c3d6a3a49b93ec81caae38ea1497e",
+        "details": [
+            "103",
+            "Monika",
+            "9875043210"
+        ],
+        "transaction": [
+            "2026-06-29 09:35:22.654259 , Withdraw 200",
+            "2026-06-29 09:35:27.032491 , Balance checked"
+        ],
+        "balance": 4800,
+        "locked": false
+    },
+    "104": {
+        "password": "7e5ae8620fc5ac135465b24fdba97f058fe5c752aa99328d4f97d156ff6fdf9e",
+        "details": [
+            "104",
+            "Prasad",
+            "8657432189"
+        ],
+        "transaction": [
+            "2026-06-29 09:36:00.293578 , Balance checked"
+        ],
+        "balance": 4200,
+        "locked": false
+    },
+    "105": {
+        "password": "0ae3305415102d365f21b19b0ba90eebfebd1c4f38b79ae87dce1655a31650a4",
+        "details": [
+            "105",
+            "Suraj",
+            "7845321908"
+        ],
+        "transaction": [
+            "2026-06-29 09:36:30.987164 , Deposited 3000"
+        ],
+        "balance": 6000,
+        "locked": false
+    },
+    "106": {
+        "password": "301790d31381dbc648a366c75189ae602614ca938e8736135250850a74d10914",
+        "details": [
+            "106",
+            "Vijaya",
+            "9876332211"
+        ],
+        "transaction": [
+            "2026-06-29 09:38:33.947905 , Withdraw 1000",
+            "2026-06-29 09:38:42.092223 , Balance checked"
+        ],
+        "balance": 8000,
+        "locked": false
+    },
+    "107": {
+        "password": "b9443c4e519c6e9adc019a94c44c63c410a1f3a213e6d4fd66e1e12157d10800",
+        "details": [
+            "107",
+            "Leela",
+            "7887766554"
+        ],
+        "transaction": [],
+        "balance": 2000,
+        "locked": false
+    }
+}
